@@ -1,0 +1,97 @@
+﻿dataset;language_code;model;ndcg_cut_10;ttr_global;avg_subword_entropy;20A Fusion of Selected Inflectional Formatives;22A Inflectional Synthesis of the Verb;49A Number of Cases;81A Order of Subject, Object and Verb
+miracl;ar;BM25;0.4809;0.0216203782677424;;;;;3 VSO
+miracl;bn;BM25;0.5079;0.0395395960546022;;;;;1 SOV
+miracl;de;BM25;0.2262;0.0076924584397131;;1 Exclusively concatenative;2 2-3 categories per word;4 4 cases;7 No dominant order
+miracl;en;BM25;0.3506;0.0040878362450932;;1 Exclusively concatenative;2 2-3 categories per word;2 2 cases;2 SVO
+miracl;es;BM25;0.3193;0.0046367786500949;;1 Exclusively concatenative;3 4-5 categories per word;1 No morphological case-marking;2 SVO
+miracl;fa;BM25;0.3334;0.0141189948973751;;1 Exclusively concatenative;3 4-5 categories per word;2 2 cases;1 SOV
+miracl;fi;BM25;0.5513;0.0405357103031907;;1 Exclusively concatenative;2 2-3 categories per word;8 10 or more cases;2 SVO
+miracl;fr;BM25;0.1832;0.004068588204868;;1 Exclusively concatenative;3 4-5 categories per word;1 No morphological case-marking;2 SVO
+miracl;hi;BM25;0.4578;0.0224969262419374;;1 Exclusively concatenative;2 2-3 categories per word;;1 SOV
+miracl;id;BM25;0.4473;0.0130848467425091;;2 Exclusively isolating;3 4-5 categories per word;1 No morphological case-marking;2 SVO
+miracl;ja;BM25;0.3689;0.0026084647948072;;1 Exclusively concatenative;3 4-5 categories per word;7 8-9 cases;1 SOV
+miracl;ko;BM25;0.419;0.072583968931033;;1 Exclusively concatenative;4 6-7 categories per word;6 6-7 cases;1 SOV
+miracl;ru;BM25;0.3342;0.0112376164383426;;1 Exclusively concatenative;3 4-5 categories per word;6 6-7 cases;2 SVO
+miracl;sw;BM25;0.3826;0.0447715799968515;;1 Exclusively concatenative;3 4-5 categories per word;1 No morphological case-marking;2 SVO
+miracl;te;BM25;0.4942;0.0496763816959358;;;;;1 SOV
+miracl;th;BM25;0.4838;0.3704418023173245;;7 Isolating/concatenative;2 2-3 categories per word;1 No morphological case-marking;2 SVO
+miracl;yo;BM25;0.4059;0.0781785394884945;;4 Tonal/isolating;4 6-7 categories per word;1 No morphological case-marking;2 SVO
+miracl;zh;BM25;0.1801;0.0017873326092545;;7 Isolating/concatenative;1 0-1 category per word;1 No morphological case-marking;2 SVO
+miracl;ar;mE5;0.5034;0.0003578867041041;3.880421139704579;;;;3 VSO
+miracl;bn;mE5;0.5702;0.0010336209858038;4.082979686290159;;;;1 SOV
+miracl;de;mE5;0.2278;6.89745704202815e-05;4.008137797502079;1 Exclusively concatenative;2 2-3 categories per word;4 4 cases;7 No dominant order
+miracl;en;mE5;0.1561;4.767713859914882e-05;3.88349558902025;1 Exclusively concatenative;2 2-3 categories per word;2 2 cases;2 SVO
+miracl;es;mE5;0.2212;0.0001126285041316;3.924117284834656;1 Exclusively concatenative;3 4-5 categories per word;1 No morphological case-marking;2 SVO
+miracl;fa;mE5;0.3534;0.0003854837119904;3.651303178125784;1 Exclusively concatenative;3 4-5 categories per word;2 2 cases;1 SOV
+miracl;fi;mE5;0.5721;0.0004156644129117;4.01321714970131;1 Exclusively concatenative;2 2-3 categories per word;8 10 or more cases;2 SVO
+miracl;fr;mE5;0.2014;8.352641770344047e-05;3.888886090380167;1 Exclusively concatenative;3 4-5 categories per word;1 No morphological case-marking;2 SVO
+miracl;hi;mE5;0.3145;0.0008912717771151;3.892479058515325;1 Exclusively concatenative;2 2-3 categories per word;;1 SOV
+miracl;id;mE5;0.2275;0.0006569505748365;3.7451114416155153;2 Exclusively isolating;3 4-5 categories per word;1 No morphological case-marking;2 SVO
+miracl;ja;mE5;0.3826;0.0001287192307385;3.8944001980208967;1 Exclusively concatenative;3 4-5 categories per word;7 8-9 cases;1 SOV
+miracl;ko;mE5;0.3977;0.0004609009284991;3.911359114412938;1 Exclusively concatenative;4 6-7 categories per word;6 6-7 cases;1 SOV
+miracl;ru;mE5;0.3907;0.0001257829762415;3.949113579829116;1 Exclusively concatenative;3 4-5 categories per word;6 6-7 cases;2 SVO
+miracl;sw;mE5;0.2499;0.0048371414476291;3.5638166799806146;1 Exclusively concatenative;3 4-5 categories per word;1 No morphological case-marking;2 SVO
+miracl;te;mE5;0.5887;0.0005698254853707;3.925265779704791;;;;1 SOV
+miracl;th;mE5;0.5551;0.000932967083684;3.925535446291895;7 Isolating/concatenative;2 2-3 categories per word;1 No morphological case-marking;2 SVO
+miracl;yo;mE5;0.3823;0.00773781573312;3.348005955245009;4 Tonal/isolating;4 6-7 categories per word;1 No morphological case-marking;2 SVO
+miracl;zh;mE5;0.1874;0.0002045225397134;3.7702303399186254;7 Isolating/concatenative;1 0-1 category per word;1 No morphological case-marking;2 SVO
+miracl;ar;LaBSE;0.0287;0.0006054669451611;3.8222333216477535;;;;3 VSO
+miracl;bn;LaBSE;0.1546;0.0018076688298633;3.9792355566135584;;;;1 SOV
+miracl;de;LaBSE;0.0489;0.000125577892065;3.923062104261165;1 Exclusively concatenative;2 2-3 categories per word;4 4 cases;7 No dominant order
+miracl;en;LaBSE;0.0211;8.585422017124093e-05;3.752416703023108;1 Exclusively concatenative;2 2-3 categories per word;2 2 cases;2 SVO
+miracl;es;LaBSE;0.0424;0.0002012361708166;3.817597904777672;1 Exclusively concatenative;3 4-5 categories per word;1 No morphological case-marking;2 SVO
+miracl;fa;LaBSE;0.0524;0.000661949020029;3.61031302786022;1 Exclusively concatenative;3 4-5 categories per word;2 2 cases;1 SOV
+miracl;fi;LaBSE;0.1296;0.0007585577874499;3.949402669215676;1 Exclusively concatenative;2 2-3 categories per word;8 10 or more cases;2 SVO
+miracl;fr;LaBSE;0.0229;0.0001543752343662;3.757391200128479;1 Exclusively concatenative;3 4-5 categories per word;1 No morphological case-marking;2 SVO
+miracl;hi;LaBSE;0.1278;0.0014661207608851;3.82556182904785;1 Exclusively concatenative;2 2-3 categories per word;;1 SOV
+miracl;id;LaBSE;0.0545;0.0012636486604252;3.6248099695637066;2 Exclusively isolating;3 4-5 categories per word;1 No morphological case-marking;2 SVO
+miracl;ja;LaBSE;0.0287;0.0001700785430268;4.02542546575862;1 Exclusively concatenative;3 4-5 categories per word;7 8-9 cases;1 SOV
+miracl;ko;LaBSE;0.1241;0.0007645577976334;3.888434864792103;1 Exclusively concatenative;4 6-7 categories per word;6 6-7 cases;1 SOV
+miracl;ru;LaBSE;0.0509;0.000214256994173;3.8929358375423626;1 Exclusively concatenative;3 4-5 categories per word;6 6-7 cases;2 SVO
+miracl;sw;LaBSE;0.1532;0.0091449087557387;3.4351543070537662;1 Exclusively concatenative;3 4-5 categories per word;1 No morphological case-marking;2 SVO
+miracl;te;LaBSE;0.0795;0.000991404374876;3.815219596890056;;;;1 SOV
+miracl;th;LaBSE;0.0848;0.0010265587939173;4.131135078584078;7 Isolating/concatenative;2 2-3 categories per word;1 No morphological case-marking;2 SVO
+miracl;yo;LaBSE;0.1736;0.0174920166901496;3.2578489788232234;4 Tonal/isolating;4 6-7 categories per word;1 No morphological case-marking;2 SVO
+miracl;zh;LaBSE;0.0063;0.0002443420581032;3.885787656479952;7 Isolating/concatenative;1 0-1 category per word;1 No morphological case-marking;2 SVO
+mmarco;ar;BM25;0.0169;0.0051829531582521;;;;;3 VSO
+mmarco;de;BM25;0.0204;0.007968723042129;;1 Exclusively concatenative;2 2-3 categories per word;4 4 cases;7 No dominant order
+mmarco;en;BM25;0.0287;0.0075523783424947;;1 Exclusively concatenative;2 2-3 categories per word;2 2 cases;2 SVO
+mmarco;es;BM25;0.0239;0.0032342441972408;;1 Exclusively concatenative;3 4-5 categories per word;1 No morphological case-marking;2 SVO
+mmarco;fr;BM25;0.0239;0.0032379362351187;;1 Exclusively concatenative;3 4-5 categories per word;1 No morphological case-marking;2 SVO
+mmarco;hi;BM25;0.0208;0.0035786734395916;;1 Exclusively concatenative;2 2-3 categories per word;;1 SOV
+mmarco;id;BM25;0.0226;0.0043342618746336;;2 Exclusively isolating;3 4-5 categories per word;1 No morphological case-marking;2 SVO
+mmarco;it;BM25;0.0232;0.0040776162122014;;;;1 No morphological case-marking;2 SVO
+mmarco;ja;BM25;0.0218;0.004084524947172;;1 Exclusively concatenative;3 4-5 categories per word;7 8-9 cases;1 SOV
+mmarco;nl;BM25;0.0214;0.0070126444759442;;;;1 No morphological case-marking;7 No dominant order
+mmarco;pt;BM25;0.0238;0.0035907674630551;;;;;2 SVO
+mmarco;ru;BM25;0.0193;0.0054089532896794;;1 Exclusively concatenative;3 4-5 categories per word;6 6-7 cases;2 SVO
+mmarco;vi;BM25;0.0206;0.0024123987129978;;2 Exclusively isolating;1 0-1 category per word;1 No morphological case-marking;2 SVO
+mmarco;zh;BM25;0.0162;0.0018799938105603;;7 Isolating/concatenative;1 0-1 category per word;1 No morphological case-marking;2 SVO
+mmarco;ar;mE5;0.0058;7.80202726772732e-05;4.024454222042291;;;;3 VSO
+mmarco;de;mE5;0.0063;6.906427145761275e-05;4.014708894876879;1 Exclusively concatenative;2 2-3 categories per word;4 4 cases;7 No dominant order
+mmarco;en;mE5;0.0054;7.545442291873981e-05;3.871976688846807;1 Exclusively concatenative;2 2-3 categories per word;2 2 cases;2 SVO
+mmarco;es;mE5;0.008;6.762460941876037e-05;3.932157541345558;1 Exclusively concatenative;3 4-5 categories per word;1 No morphological case-marking;2 SVO
+mmarco;fr;mE5;0.008;6.186195171747284e-05;4.030594419224571;1 Exclusively concatenative;3 4-5 categories per word;1 No morphological case-marking;2 SVO
+mmarco;hi;mE5;0.0102;5.209252443891592e-05;4.048586030803346;1 Exclusively concatenative;2 2-3 categories per word;;1 SOV
+mmarco;id;mE5;0.0042;8.174710294206742e-05;3.854422069246044;2 Exclusively isolating;3 4-5 categories per word;1 No morphological case-marking;2 SVO
+mmarco;it;mE5;0.0059;6.741062574431062e-05;4.019786232485417;;;1 No morphological case-marking;2 SVO
+mmarco;ja;mE5;0.0058;7.380993087764002e-05;3.907116625022559;1 Exclusively concatenative;3 4-5 categories per word;7 8-9 cases;1 SOV
+mmarco;nl;mE5;0.0051;6.943821977899156e-05;3.995435888208877;;;1 No morphological case-marking;7 No dominant order
+mmarco;pt;mE5;0.0073;7.040008769048925e-05;3.9582919327663695;;;;2 SVO
+mmarco;ru;mE5;0.0087;8.121085113997387e-05;4.067280576037456;1 Exclusively concatenative;3 4-5 categories per word;6 6-7 cases;2 SVO
+mmarco;vi;mE5;0.0087;6.391207114703997e-05;4.016478361817029;2 Exclusively isolating;1 0-1 category per word;1 No morphological case-marking;2 SVO
+mmarco;zh;mE5;0.0041;9.656103728489932e-05;3.757146250349837;7 Isolating/concatenative;1 0-1 category per word;1 No morphological case-marking;2 SVO
+mmarco;ar;LaBSE;0.004;0.0001594276508035;3.9400060204210727;;;;3 VSO
+mmarco;de;LaBSE;0.0081;0.0001492163017574;3.934977814447052;1 Exclusively concatenative;2 2-3 categories per word;4 4 cases;7 No dominant order
+mmarco;en;LaBSE;0.0061;0.0001685576789964;3.756332348175276;1 Exclusively concatenative;2 2-3 categories per word;2 2 cases;2 SVO
+mmarco;es;LaBSE;0.0075;0.000146590811913;3.848512162450598;1 Exclusively concatenative;3 4-5 categories per word;1 No morphological case-marking;2 SVO
+mmarco;fr;LaBSE;0.007;0.0001372711304865;3.919688397862091;1 Exclusively concatenative;3 4-5 categories per word;1 No morphological case-marking;2 SVO
+mmarco;hi;LaBSE;0.0066;0.000110196798549;3.9557792420763103;1 Exclusively concatenative;2 2-3 categories per word;;1 SOV
+mmarco;id;LaBSE;0.007;0.0001785759346167;3.7408270237376855;2 Exclusively isolating;3 4-5 categories per word;1 No morphological case-marking;2 SVO
+mmarco;it;LaBSE;0.0066;0.0001460978430945;3.930842479477208;;;1 No morphological case-marking;2 SVO
+mmarco;ja;LaBSE;0.0039;0.0001106437920191;4.123063468893133;1 Exclusively concatenative;3 4-5 categories per word;7 8-9 cases;1 SOV
+mmarco;nl;LaBSE;0.0084;0.0001544836329221;3.898011543929733;;;1 No morphological case-marking;7 No dominant order
+mmarco;pt;LaBSE;0.008;0.0001541864072238;3.8705504084237066;;;;2 SVO
+mmarco;ru;LaBSE;0.0078;0.0001608897648898;3.9955807574201487;1 Exclusively concatenative;3 4-5 categories per word;6 6-7 cases;2 SVO
+mmarco;vi;LaBSE;0.0056;0.0001319937257305;3.962418780402961;2 Exclusively isolating;1 0-1 category per word;1 No morphological case-marking;2 SVO
+mmarco;zh;LaBSE;0.0031;0.0001272823781354;3.980727944205877;7 Isolating/concatenative;1 0-1 category per word;1 No morphological case-marking;2 SVO
