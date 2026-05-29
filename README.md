@@ -6,6 +6,9 @@ WALRUS is a multilingual dataset designed to study how linguistic structure infl
 - Retrieval metrics from major multilingual IR benchmarks
 - Structural linguistic features derived from WALS
 - Linguistic complexity measures (e.g., entropy, TTR, vocabulary richness)
-- A unified language-level schema enabling statistical analysis and cross-lingual comparison
+- A unified schema enabling statistical analysis and cross-lingual comparison
 
-WALRUS enables researchers to explore whether typological and complexity-based descriptors can explain performance variation in both sparse and dense multilingual retrieval systems.
+WALRUS allows researchers to explore whether typological and complexity-based descriptors can explain performance variation in both sparse and dense multilingual retrieval systems.
+
+The construction of the dataset and findings of statistical experiments (with visualizations) can be found in the thesis 
+["Linguistic Typology Features as Performance Predictors"](Linguistic_Typology_Features_as_Performance_Predictors.pdf).
